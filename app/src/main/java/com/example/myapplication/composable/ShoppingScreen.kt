@@ -105,7 +105,7 @@ fun ShoppingScreen(viewModel: ShoppingViewModel= hiltViewModel()) {
             ) {
                 Column(modifier = Modifier.weight(1f)) {
                     Text(item.name)
-                    Text("$${item.price} * ${item.quantity}")
+                    Text("$${item.price} x ${item.quantity}")
                 }
                 Checkbox(
                     checked = item.isBought,
