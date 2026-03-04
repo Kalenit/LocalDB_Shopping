@@ -74,4 +74,8 @@ dependencies {
     implementation("androidx.hilt:hilt-lifecycle-viewmodel:1.3.0")
     implementation("androidx.hilt:hilt-navigation-compose:1.0.0")
 
+    // build.gradle.kts (app module)
+    implementation("androidx.datastore:datastore-preferences:1.1.1")
+    implementation("androidx.datastore:datastore-preferences-core:1.1.1")
+
 }
